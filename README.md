@@ -6,8 +6,8 @@ Rule-based meter analysis for German poems. For each syllable it computes stress
 
 The pipeline follows Metricalizer² by Klemens Bobenhausen and colleagues:
 
-- K. Bobenhausen, B. Hammerich: „Métrique littéraire, métrique linguistique et métrique algorithmique de l'allemand mises en jeu dans le programme Metricalizer²", *Langages* 199 (2015), [doi:10.3917/lang.199.0067](https://doi.org/10.3917/lang.199.0067). This is the source for the numeric stress score and its binarised form, prosodic dominance, the choice between meter templates by minimal complexity, and the complexity weights for licences and violations.
-- K. Bobenhausen, I. Gehl: „Automatisches metrisches Markup", *Jahrbuch für Computerphilologie* 7 (2009), [archived online version](http://web.archive.org/web/20161107225645id_/http://computerphilologie.tu-darmstadt.de/jg07/bobgehl.html). This is the source for rule-based stress evidence without a dictionary, "blühen" as the worked example, and stem consonant clusters.
+- K. Bobenhausen, B. Hammerich: „Métrique littéraire, métrique linguistique et métrique algorithmique de l'allemand mises en jeu dans le programme Metricalizer²", *Langages* 199 (2015), pp. 67–88, [doi:10.3917/lang.199.0067](https://doi.org/10.3917/lang.199.0067). This is the source for the numeric stress score and its binarised form, prosodic dominance, the choice between meter templates by minimal complexity, and the complexity weights for licences and violations.
+- K. Bobenhausen, G. Gehl: „Automatisches metrisches Markup deutschsprachiger Gedichte", *Jahrbuch für Computerphilologie* 7 (2009), [archived online version](http://web.archive.org/web/20161107225645id_/http://computerphilologie.tu-darmstadt.de/jg07/bobgehl.html). This is the source for rule-based stress evidence without a dictionary, "blühen" as the worked example, and stem consonant clusters.
 
 The complexity messages are the German wording of the original. The licence and violation weights were read off analyses archived from metricalizer.de (`fixtures/m2/`).
 

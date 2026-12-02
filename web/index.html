@@ -53,6 +53,73 @@ Als flöge sie nach Haus.</textarea>
 </div>
 </section>
 <section id="result" class="card"></section>
+<section class="card prose">
+<h2>So liest man die Analyse</h2>
+<p>Jede Zelle ist eine Silbe. Darunter steht, welche Position das Metrum ihr zuweist: <code>+</code> Hebung, <code>-</code> Senkung. Hebungen sind blau hinterlegt; ein senkrechter Strich trennt die Wörter. Rechts neben jedem Vers stehen sein Reimbuchstabe und seine Komplexität.</p>
+<dl>
+<dt>Metrum</dt>
+<dd>Das Versmaß, das am wenigsten Abweichungen erzwingt. „(erzwungen)“: oben vorgegeben statt automatisch gewählt.</dd>
+<dt>Komplexität</dt>
+<dd>Wie stark Sprachbetonung und Metrum gegeneinander stehen. Für einen Vers: 100 × Summe der Abweichungsgewichte ÷ Silbenzahl. Für die Strophe der Mittelwert ihrer Verse, für das Gedicht der Mittelwert der Strophen. 0 heißt: Jede Hebung fällt auf eine betonte Silbe, jede Senkung auf eine unbetonte.</dd>
+<dt>Regelsatz</dt>
+<dd>Prüfsumme über Betonungsregeln und Wortlisten. Analysen mit derselben Prüfsumme sind mit denselben Regeln entstanden und direkt vergleichbar.</dd>
+<dt>Beste Anpassung</dt>
+<dd>Erscheint nur bei freien Rhythmen: das Metrum, das noch am besten passte, und seine Komplexität.</dd>
+<dt>Reimbuchstabe</dt>
+<dd>Verse mit gleichem Buchstaben reimen sich, auch über Strophengrenzen hinweg. Verglichen wird der Klang ab der letzten Hebung; dasselbe Wort am Versende zählt nicht als Reim.</dd>
+</dl>
+<h3>Abweichungen</h3>
+<p>Rot hinterlegt ist eine Silbe, deren Sprachbetonung dem Metrum widerspricht. Je dunkler, desto schwerer wiegt die Abweichung. Wer mit dem Mauszeiger auf der Silbe verweilt, sieht den Grund.</p>
+<table class="legend">
+<tr><td class="c05">½</td><td><strong>Lizenz:</strong> eine Abweichung, die die Verslehre duldet. Ein unbetontes einsilbiges Wort in der Hebung („und“, „die“); ein betontes einsilbiges Wort in der Senkung am Versanfang; oder ein Vers in steigendem Metrum, der betont-unbetont statt unbetont-betont beginnt (Fußsubstitution; zählt je ½ auf beiden Silben).</td></tr>
+<tr><td class="c10">1</td><td><strong>Antilizenz:</strong> eine Schwa-Silbe in der Hebung. Ebenso jede andere Silbe eines mehrsilbigen Wortes, die gegen ihre Normalbetonung gehoben oder gesenkt wird, und ein betontes einsilbiges Wort in der Senkung im Versinneren.</td></tr>
+<tr><td class="c20">2</td><td>Die betonte Silbe eines zweisilbigen Wortes fällt in die Senkung („Himmel“ als <code>-+</code>).</td></tr>
+</table>
+<h3>Wie die Betonung bestimmt wird</h3>
+<p>Ohne Wörterbuch, allein aus Schreibung und Stellung. Jede Regel gibt einer Silbe Punkte für oder gegen Betonung; ab einem Punkt gilt sie als betont. Am Wort „blühen“ sprechen fünf Regeln für die erste Silbe: Erstsilbe eines mehrsilbigen Wortes, offene Silbe, Umlaut, Dehnungs-h und die Konsonantengruppe <i>bl</i>. Gegen die zweite spricht ihr Schwa. Weitere Regeln kennen unbetonte Vorsilben (<i>be-, ge-, ver-</i>), unbetonte und betonte Nachsilben (<i>-ung, -lich</i>; <i>-ieren, -ion</i>), Funktionswörter wie Artikel und Präpositionen sowie Diphthonge und lange Vokale. Zuletzt drückt jede betonte Silbe schwächere Nachbarsilben in die Unbetontheit, damit selten zwei Betonungen aufeinanderprallen.</p>
+<h3>Wie das Metrum gewählt wird</h3>
+<p>Jedes Versmaß wird Silbe für Silbe an das Gedicht angelegt und erhält eine Komplexität; das einfachste gewinnt. Odenstrophen und das Distichon kommen nur infrage, wenn die Silbenzahlen genau stimmen, und werden dann auch gewählt, wenn sie bis zu 10 Punkte schlechter abschneiden als das beste alternierende Metrum. Senkungsfreiheit muss dagegen mindestens 4 Punkte besser sein. Liegt selbst das beste Metrum über 25, gilt das Gedicht als in freien Rhythmen geschrieben. Das kretische Metrum wird nur geprüft, wenn man es oben auswählt.</p>
+<h3>Begriffe</h3>
+<dl>
+<dt>Hebung, Senkung</dt>
+<dd>Die betonte und die unbetonte Position im Metrum. „Betont“ und „unbetont“ meinen dagegen die Sprache selbst, die Normalbetonung eines Wortes.</dd>
+<dt>Auftakt</dt>
+<dd>Senkungen vor der ersten Hebung eines Verses.</dd>
+<dt>jambisch, trochäisch</dt>
+<dd>Hebung und Senkung wechseln ab, beginnend mit der Senkung (<code>-+-+…</code>) oder mit der Hebung (<code>+-+-…</code>).</dd>
+<dt>daktylisch, anapästisch</dt>
+<dd>Auf jede Hebung folgen zwei Senkungen (<code>+--+--…</code>), mit Auftakt <code>-+--+--…</code>; anapästisch gehen zwei Senkungen jeder Hebung voraus (<code>--+--+…</code>).</dd>
+<dt>kretisch</dt>
+<dd>Hebung, Senkung, Hebung als Fuß (<code>+-+</code>).</dd>
+<dt>Senkungsfreiheit</dt>
+<dd>Jeder Vers hat eine feste Zahl von Hebungen, dazwischen stehen eine oder zwei Senkungen; Auftakt und Versschluss haben bis zu zwei. Verse an derselben Stelle ihrer Strophe erhalten dieselbe Hebungszahl.</dd>
+<dt>Odenstrophen</dt>
+<dd>Vierzeilige Strophen nach antikem Muster mit fester Silbenzahl pro Vers. <code>x</code> ist ein Anceps, eine Position, die Hebung oder Senkung sein darf.
+<table class="schemes">
+<tr><th>alkäisch</th><td><code>-+-+-+--+-x</code> ×2<br><code>-+-+-+-+x</code><br><code>+--+--+-+x</code></td></tr>
+<tr><th>sapphisch</th><td><code>+-+-+--+-+x</code> ×3<br><code>+--+x</code></td></tr>
+<tr><th>asklepiadeisch (2 Asklepiadeen, Pherekrateus, Glykoneus)</th><td><code>+-+--++--+-x</code> ×2<br><code>+-+--+x</code><br><code>+-+--+-x</code></td></tr>
+<tr><th>asklepiadeisch (3 Asklepiadeen, Glykoneus)</th><td><code>+-+--++--+-x</code> ×3<br><code>+-+--+-x</code></td></tr>
+</table>
+</dd>
+<dt>Distichon</dt>
+<dd>Hexameter und Pentameter im Wechsel. Der Hexameter hat fünf Füße aus <code>+--</code> oder <code>+-</code> und den Schluss <code>+x</code>; der Pentameter zwei solcher Füße, eine einzelne Hebung und <code>+--+--+</code>.</dd>
+<dt>freie Rhythmen</dt>
+<dd>Kein durchgehendes Metrum. Die Tabelle zeigt dann die Sprachbetonung selbst; eine Komplexität wird nicht berechnet.</dd>
+<dt>Schwa</dt>
+<dd>Das unbetonte, gemurmelte <i>e</i> in Silben wie in „Lieb<u>e</u>“, „Erd<u>e</u>“, „träum<u>en</u>“.</dd>
+</dl>
+</section>
+<section class="card prose">
+<h2>Quellen</h2>
+<p>metricalizer2 baut das Verfahren von Metricalizer² nach, einem Webdienst von Klemens Bobenhausen und anderen, der unter metricalizer.de lief und dessen Regeln nie veröffentlicht wurden. Der Regelsatz hier ist daher neu, aus den Regelkategorien der folgenden Aufsätze gebaut.</p>
+<ul class="refs">
+<li>Klemens Bobenhausen, Benjamin Hammerich: „Métrique littéraire, métrique linguistique et métrique algorithmique de l'allemand mises en jeu dans le programme Metricalizer²“. In: <i>Langages</i> 199 (2015), S. 67–88. <a href="https://doi.org/10.3917/lang.199.0067">doi:10.3917/lang.199.0067</a>. – Zahlenwert der Betonung und seine Zweiteilung, Vorrang betonter Silben vor ihren Nachbarn, Wahl des Metrums nach geringster Komplexität, Gewichte der Lizenzen und Antilizenzen.</li>
+<li>Klemens Bobenhausen, Günter Gehl: „Automatisches metrisches Markup deutschsprachiger Gedichte“. In: <i>Jahrbuch für Computerphilologie</i> 7 (2009). <a href="http://web.archive.org/web/20161107225645/http://computerphilologie.tu-darmstadt.de/jg07/bobgehl.html">archivierte Online-Fassung</a>. – Betonungsregeln ohne Wörterbuch, das Beispiel „blühen“, Konsonantengruppen des Wortstamms, Unterscheidung von Hebung/Senkung und betont/unbetont.</li>
+<li>Metricalizer², <a href="https://web.archive.org/web/20151002132142/http://www.metricalizer.de/">metricalizer.de im Internet Archive</a>. – Wortlaut der Begründungen und Darstellung der Analyse; die Gewichte wurden an archivierten Beispielanalysen abgelesen.</li>
+</ul>
+<p>Quelltext: <a href="https://github.com/kmein/metricalizer2">github.com/kmein/metricalizer2</a></p>
+</section>
 </main>
 <script type="module" src="app.js"></script>
 </body>

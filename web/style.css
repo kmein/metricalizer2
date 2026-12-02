@@ -138,6 +138,24 @@ td.lc { color: #999; font-size: 0.85rem; text-align: right; font-variant-numeric
 
 .error { color: var(--red); margin: 0; }
 
+.prose { color: var(--strong); }
+.prose > * { max-width: 48rem; }
+.prose h2 { font-size: 1.25rem; font-weight: 400; color: var(--blue); margin: 0 0 1rem; }
+.prose h3 { font-size: 0.8rem; font-weight: 500; color: #999; text-transform: uppercase; margin: 1.75rem 0 0.5rem; }
+.prose p { margin: 0 0 0.75rem; }
+.prose code { font-size: 0.85rem; white-space: nowrap; }
+.prose dt { font-weight: 500; margin-top: 0.6rem; }
+.prose dd { margin: 0 0 0 1.5rem; }
+.prose a { color: var(--blue); }
+.prose a:hover { color: var(--blue-dark); }
+table.legend, table.schemes { border-collapse: collapse; margin: 0.5rem 0; }
+table.legend td { padding: 0.4rem 0.6rem; vertical-align: top; border-bottom: 1px solid var(--underline); }
+table.legend td:first-child { text-align: center; font-weight: 500; min-width: 2.5rem; }
+table.schemes th { font-weight: 400; text-align: left; vertical-align: top; padding: 0.3rem 1rem 0.3rem 0; }
+table.schemes td { padding: 0.3rem 0; }
+.refs { padding-left: 1.25rem; }
+.refs li { margin-bottom: 0.6rem; }
+
 @media (prefers-reduced-motion: reduce) {
   button, textarea, select { transition: none; }
 }
